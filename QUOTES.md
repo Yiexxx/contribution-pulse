@@ -173,3 +173,4 @@
 | 167 | 2026-12-03 | 🌅 早间 | 你以为的 bug,其实是 feature。 | 程序员的自我修养 |
 | 168 | 2026-12-04 | 🌅 早间 | Stay hungry, stay foolish. | Steve Jobs |
 | 169 | 2026-12-05 | 🌅 早间 | Talk is cheap. Show me the code. | Linus Torvalds |
+| 170 | 2026-12-05 | 🌆 午间 | 任何傻瓜都能写出计算机能懂的代码,好的程序员写的是人能懂的代码。 | Martin Fowler |
