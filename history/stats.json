@@ -698,5 +698,12 @@
     "current_streak": 100,
     "longest_streak": 100,
     "today": 0
+  },
+  {
+    "date": "2026-12-18",
+    "total_last_year": 411,
+    "current_streak": 101,
+    "longest_streak": 101,
+    "today": 0
   }
 ]
