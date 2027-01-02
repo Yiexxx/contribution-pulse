@@ -803,5 +803,12 @@
     "current_streak": 115,
     "longest_streak": 115,
     "today": 0
+  },
+  {
+    "date": "2027-01-02",
+    "total_last_year": 471,
+    "current_streak": 116,
+    "longest_streak": 116,
+    "today": 0
   }
 ]
